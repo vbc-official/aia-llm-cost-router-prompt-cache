@@ -1,0 +1,17 @@
+{
+  "name": "aia-llm-cost-router-prompt-cache",
+  "displayName": "Tối ưu chi phí gọi API LLM bằng định tuyến mô hình và Prompt Caching",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aia-llm-cost-router-prompt-cache",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tối ưu chi phí gọi API LLM bằng định tuyến mô hình và Prompt Caching - Thiết kế kiến trúc tối ưu chi phí và độ trễ khi gọi API LLM quy mô lớn: phân tầng độ khó | AI Skill AI Agent & BI",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill aia-llm-cost-router-prompt-cache cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho aia-llm-cost-router-prompt-cache"
+  ]
+}
